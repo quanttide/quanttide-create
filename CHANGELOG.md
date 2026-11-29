@@ -1,4 +1,5 @@
 ## [Unreleased]
+- bump `apps/qtcloud-create`：许可证改为 Apache 2.0（原 CC BY 4.0）
 
 ### Added
 
