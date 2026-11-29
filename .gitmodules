@@ -22,3 +22,9 @@
 [submodule "assets/fictions/founder"]
 	path = assets/fictions/founder
 	url = https://github.com/quanttide/quanttide-fiction-of-founder.git
+[submodule "data/brochure"]
+	path = data/brochure
+	url = https://github.com/quanttide/quanttide-brochure-of-creative-work.git
+[submodule "data/insight"]
+	path = data/insight
+	url = https://github.com/quanttide/quanttide-insight-of-creative-work.git

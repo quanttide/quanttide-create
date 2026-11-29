@@ -6,7 +6,9 @@
 
 ## 目录
 
+- `data/brochure/` — 宣传册（quanttide-brochure-of-creative-work）
 - `data/context/` — 待归位记忆（quanttide-context-of-creative-work）
+- `data/insight/` — 洞察（quanttide-insight-of-creative-work）
 - `data/journal/` — 日志（quanttide-journal-of-creative-work）
 - `data/library/` — 参考（quanttide-library-of-creative-work）
 - `data/profile/` — 档案，按租户分目录（quanttide-profile-of-creative-work）
@@ -24,7 +26,9 @@
 |------|------|
 | `docs/gallery` | 案例集 (git submodule → quanttide-gallery-of-creative-work) |
 | `apps/qtcloud-create` | 工作台 (git submodule → qtcloud-create) |
+| `data/brochure` | 宣传册 (git submodule → quanttide-brochure-of-creative-work) |
 | `data/context` | 待归位记忆 (git submodule → quanttide-context-of-creative-work) |
+| `data/insight` | 洞察 (git submodule → quanttide-insight-of-creative-work) |
 | `data/journal` | 日志 (git submodule → quanttide-journal-of-creative-work) |
 | `data/library` | 参考 (git submodule → quanttide-library-of-creative-work) |
 | `data/profile` | 档案 (git submodule → quanttide-profile-of-creative-work) |
