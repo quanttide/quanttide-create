@@ -6,12 +6,16 @@
 
 ## 目录
 
+- `data/archive/` — 归档（quanttide-archive-of-creative-work）
 - `data/brochure/` — 宣传册（quanttide-brochure-of-creative-work）
 - `data/context/` — 待归位记忆（quanttide-context-of-creative-work）
 - `data/insight/` — 洞察（quanttide-insight-of-creative-work）
+- `data/intention/` — 意图（quanttide-intention-of-creative-work）
 - `data/journal/` — 日志（quanttide-journal-of-creative-work）
 - `data/library/` — 参考（quanttide-library-of-creative-work）
 - `data/profile/` — 档案，按租户分目录（quanttide-profile-of-creative-work）
+- `data/report/` — 报告（quanttide-report-of-creative-work）
+- `data/roadmap/` — 路线图（quanttide-roadmap-of-creative-work）
 - `assets/fiction/` — 小说原文（quanttide-fiction-of-founder），剧本改写的原始素材
 - `apps/` — 应用：qtcloud-create（工作台，含 src/studio 界面）
 - `docs/gallery/` — 案例集：工具与创意配合的判例（元方法）
@@ -25,13 +29,22 @@
 | 路径 | 说明 |
 |------|------|
 | `docs/gallery` | 案例集 (git submodule → quanttide-gallery-of-creative-work) |
+| `docs/bylaw` | 章程 (git submodule → quanttide-bylaw-of-creative-work) |
+| `docs/essay` | 札记 (git submodule → quanttide-essay-of-creative-work) |
+| `docs/handbook` | 手册 (git submodule → quanttide-handbook-of-creative-work) |
+| `docs/specification` | 标准 (git submodule → quanttide-specification-of-creative-work) |
+| `docs/tutorial` | 教程 (git submodule → quanttide-tutorial-of-creative-work) |
 | `apps/qtcloud-create` | 工作台 (git submodule → qtcloud-create) |
+| `data/archive` | 归档 (git submodule → quanttide-archive-of-creative-work) |
 | `data/brochure` | 宣传册 (git submodule → quanttide-brochure-of-creative-work) |
 | `data/context` | 待归位记忆 (git submodule → quanttide-context-of-creative-work) |
 | `data/insight` | 洞察 (git submodule → quanttide-insight-of-creative-work) |
+| `data/intention` | 意图 (git submodule → quanttide-intention-of-creative-work) |
 | `data/journal` | 日志 (git submodule → quanttide-journal-of-creative-work) |
 | `data/library` | 参考 (git submodule → quanttide-library-of-creative-work) |
 | `data/profile` | 档案 (git submodule → quanttide-profile-of-creative-work) |
+| `data/report` | 报告 (git submodule → quanttide-report-of-creative-work) |
+| `data/roadmap` | 路线图 (git submodule → quanttide-roadmap-of-creative-work) |
 | `examples/quanttide-create-lab` | 创意工作实验室 (git submodule → quanttide-create-lab) |
 | `assets/fiction` | 小说原文 (git submodule → quanttide-fiction-of-founder) |
 
