@@ -1,5 +1,6 @@
 ## [Unreleased]
 
+- `data/profile` 移出 `plays/`、`scripts/`、`images/`、`shots/` 至新仓 quanttide-profile-of-drama-production（挂 drama 领域 data/profile）——影视制作档案归 drama 领域，`images/` 更名 `concepts/`
 - `data/profile` 移出 `panels/` 至 quanttide-comic-of-founder——漫画分格归创始人漫画作品仓，仓内改按 作品 > 章节 > 格子 组织
 - bump `apps/qtcloud-create`：lite 漫画事实源改指 quanttide-comic-of-founder 的 `职场言情/` 章节目录
 - bump `apps/qtcloud-create`：许可证改为 Apache 2.0（原 CC BY 4.0）
