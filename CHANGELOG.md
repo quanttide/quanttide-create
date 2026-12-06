@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+- 卸载 `assets/fiction` 子模块：小说原文已由 fiction 领域 `assets/founder` 同仓挂载，本仓不再重复挂；挂载侧独有的一篇《台下听众》已先补进原仓
+- `data/insight` 移出 `qtgame-love.md` 至 quanttide-insight-of-game-development 的 `qtgame-love/创意设计.md`——游戏创意归游戏领域
 - `data/profile` 移出 `plays/`、`scripts/`、`images/`、`shots/` 至新仓 quanttide-profile-of-drama-production（挂 drama 领域 data/profile）——影视制作档案归 drama 领域，`images/` 更名 `concepts/`
 - `data/profile` 移出 `panels/` 至 quanttide-comic-of-founder——漫画分格归创始人漫画作品仓，仓内改按 作品 > 章节 > 格子 组织
 - bump `apps/qtcloud-create`：lite 漫画事实源改指 quanttide-comic-of-founder 的 `职场言情/` 章节目录
